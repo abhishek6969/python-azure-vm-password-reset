@@ -70,7 +70,7 @@ This has been done to protect sensitive information while still providing a real
 
 ```csv
 name,subscription,rg
-vm.appsrv.prod,BA.PT.EM.CPT.Automation.Prod,rg.t1.appsrv.prod
+vm1.sub-1,rg-1
 ```
 
 - `name` — Azure VM resource name
