@@ -1,0 +1,160 @@
+name,rg,subscription,status,error,timestamp
+vm-1,rg-1,sub-1,Success,,2026-03-11 12:39:42
+vm-2,rg-2,sub-1,Success,,2026-03-11 12:39:57
+vm-3,rg-3,sub-1,Success,,2026-03-11 12:40:43
+vm-4,rg-3,sub-1,Skipped,"VM not eligible: powerState=VM deallocated, agentStatus=None",2026-03-11 12:40:51
+vm-5,rg-4,sub-1,Skipped,"VM not eligible: powerState=VM running, agentStatus=Not Ready",2026-03-11 12:40:56
+vm-6,rg-5,sub-1,Success,,2026-03-11 12:41:09
+vm-7,rg-1,sub-1,Success,,2026-03-11 12:41:21
+vm-8,rg-6,sub-1,Success,,2026-03-11 12:42:06
+vm-9,rg-7,sub-1,Success,,2026-03-11 12:42:54
+vm-10,rg-5,sub-1,Success,,2026-03-11 12:43:47
+vm-11,rg-1,sub-1,Skipped,"VM not eligible: powerState=VM deallocated, agentStatus=None",2026-03-11 12:44:00
+vm-12,rg-8,sub-1,Success,,2026-03-11 12:45:02
+vm-13,rg-9,sub-2,Success,,2026-03-11 12:45:36
+vm-14,rg-10,sub-3,Success,,2026-03-11 12:45:58
+vm-15,rg-10,sub-3,Success,,2026-03-11 12:46:11
+vm-16,rg-10,sub-3,Success,,2026-03-11 12:46:24
+vm-17,rg-11,sub-4,Skipped,"VM not eligible: powerState=VM deallocated, agentStatus=None",2026-03-11 12:46:30
+vm-18,rg-4,sub-1,Success,,2026-03-11 12:47:19
+vm-19,rg-4,sub-1,Success,,2026-03-11 12:48:00
+vm-20,rg-12,sub-5,Success,,2026-03-11 12:48:11
+vm-21,rg-13,sub-6,Success,,2026-03-11 12:48:26
+vm-22,rg-14,sub-7,Success,,2026-03-11 12:49:07
+vm-23,rg-14,sub-7,Success,,2026-03-11 12:49:48
+vm-24,rg-14,sub-7,Success,,2026-03-11 12:50:32
+vm-25,rg-14,sub-7,Success,,2026-03-11 12:51:15
+vm-26,rg-14,sub-7,Success,,2026-03-11 12:51:56
+vm-27,rg-14,sub-7,Success,,2026-03-11 12:52:38
+vm-28,rg-14,sub-7,Success,,2026-03-11 12:53:19
+vm-29,rg-15,sub-8,Success,,2026-03-11 12:54:01
+vm-30,rg-16,sub-5,Success,,2026-03-11 12:54:13
+vm-31,rg-17,sub-9,Success,,2026-03-11 12:54:59
+vm-32,rg-17,sub-9,Success,,2026-03-11 12:55:47
+vm-33,rg-17,sub-9,Success,,2026-03-11 12:55:58
+vm-34,rg-17,sub-9,Success,,2026-03-11 12:56:11
+vm-35,rg-17,sub-9,Success,,2026-03-11 12:56:29
+vm-36,rg-17,sub-9,Success,,2026-03-11 12:56:44
+vm-37,rg-17,sub-9,Success,,2026-03-11 12:56:58
+vm-38,rg-18,sub-6,Success,,2026-03-11 12:59:24
+vm-39,rg-13,sub-10,Success,,2026-03-11 13:00:18
+vm-40,rg-19,sub-11,Success,,2026-03-11 13:00:34
+vm-41,rg-16,sub-5,Success,,2026-03-11 13:01:20
+vm-42,rg-13,sub-10,Success,,2026-03-11 13:01:43
+vm-43,rg-13,sub-10,Success,,2026-03-11 13:02:30
+vm-44,rg-20,sub-5,Success,,2026-03-11 13:03:34
+vm-45,rg-20,sub-5,Success,,2026-03-11 13:04:31
+vm-46,rg-21,sub-10,Success,,2026-03-11 13:04:57
+vm-47,rg-22,sub-12,Skipped,"VM not eligible: powerState=VM deallocated, agentStatus=None",2026-03-11 13:05:06
+vm-48,rg-23,sub-13,Skipped,"VM not eligible: powerState=VM deallocated, agentStatus=None",2026-03-11 13:05:18
+vm-49,rg-23,sub-13,Skipped,"VM not eligible: powerState=VM deallocated, agentStatus=None",2026-03-11 13:05:28
+vm-50,rg-23,sub-13,Skipped,"VM not eligible: powerState=VM deallocated, agentStatus=None",2026-03-11 13:05:36
+vm-51,rg-24,sub-14,Success,,2026-03-11 13:06:23
+vm-52,rg-25,sub-15,Success,,2026-03-11 15:04:13
+vm-53,rg-25,sub-15,Success,,2026-03-11 15:05:58
+vm-54,rg-25,sub-15,Success,,2026-03-11 15:07:44
+vm-55,rg-25,sub-15,Success,,2026-03-11 15:09:03
+vm-56,rg-25,sub-15,Success,,2026-03-11 15:10:22
+vm-57,rg-25,sub-15,Success,,2026-03-11 15:11:52
+vm-58,rg-25,sub-15,Success,,2026-03-11 15:13:08
+vm-59,rg-26,sub-11,Success,,2026-03-11 15:13:57
+vm-60,rg-27,sub-16,Success,,2026-03-11 15:14:48
+vm-61,rg-28,sub-17,Success,,2026-03-11 15:15:48
+vm-62,rg-25,sub-15,Success,,2026-03-11 15:17:15
+vm-63,rg-25,sub-15,Success,,2026-03-11 15:18:37
+vm-64,rg-25,sub-15,Success,,2026-03-11 15:19:57
+vm-65,rg-29,sub-18,Success,,2026-03-11 15:20:48
+vm-66,rg-29,sub-18,Skipped,"VM not eligible: powerState=VM deallocated, agentStatus=None",2026-03-11 15:20:55
+vm-67,rg-30,sub-19,Success,,2026-03-11 15:21:43
+vm-68,rg-31,sub-20,Success,,2026-03-11 15:22:30
+vm-69,rg-32,sub-21,Success,,2026-03-11 15:23:16
+vm-70,rg-32,sub-21,Success,,2026-03-11 15:24:01
+vm-71,rg-32,sub-21,Success,,2026-03-11 15:24:46
+vm-72,rg-16,sub-5,Success,,2026-03-11 15:25:29
+vm-73,rg-16,sub-5,Success,,2026-03-11 15:26:14
+vm-74,rg-33,sub-22,Success,,2026-03-11 15:26:57
+vm-75,rg-34,sub-23,Skipped,"VM not eligible: powerState=VM deallocated, agentStatus=None",2026-03-11 15:27:04
+vm-76,rg-35,sub-10,Skipped,"VM not eligible: powerState=VM deallocated, agentStatus=None",2026-03-11 15:27:09
+vm-77,rg-36,sub-24,Success,,2026-03-11 15:27:58
+vm-78,rg-30,sub-19,Success,,2026-03-11 15:28:43
+vm-79,rg-37,sub-25,Success,,2026-03-11 15:29:27
+vm-80,rg-38,sub-19,Success,,2026-03-11 15:30:43
+vm-81,rg-38,sub-19,Success,,2026-03-11 15:33:36
+vm-82,rg-30,sub-19,Success,,2026-03-11 15:34:58
+vm-83,rg-39,sub-26,Success,,2026-03-11 15:35:45
+vm-84,rg-39,sub-26,Success,,2026-03-11 15:36:33
+vm-85,rg-2,sub-1,Success,,2026-03-11 15:37:26
+vm-86,rg-40,sub-27,Success,,2026-03-11 15:38:11
+vm-87,rg-40,sub-27,Success,,2026-03-11 15:38:54
+vm-88,rg-6,sub-1,Success,,2026-03-11 15:39:38
+vm-89,rg-41,sub-28,Success,,2026-03-11 15:40:22
+vm-90,rg-41,sub-28,Success,,2026-03-11 15:43:14
+vm-91,rg-42,sub-18,Success,,2026-03-11 15:44:33
+vm-92,rg-43,sub-29,Success,,2026-03-11 15:45:19
+vm-93,rg-44,sub-30,Skipped,"VM not eligible: powerState=VM deallocated, agentStatus=None",2026-03-11 15:45:25
+vm-94,rg-45,sub-30,Success,,2026-03-11 15:47:11
+vm-95,rg-46,sub-30,Success,,2026-03-11 15:48:28
+vm-96,rg-47,sub-30,Success,,2026-03-11 15:49:27
+vm-97,rg-48,sub-30,Success,,2026-03-11 15:50:16
+vm-98,rg-47,sub-30,Success,,2026-03-11 15:51:39
+vm-99,rg-48,sub-30,Success,,2026-03-11 15:52:21
+vm-100,rg-48,sub-30,Success,,2026-03-11 15:53:12
+vm-101,rg-48,sub-30,Success,,2026-03-11 15:53:55
+vm-102,rg-45,sub-30,Success,,2026-03-11 15:55:12
+vm-103,rg-46,sub-30,Success,,2026-03-11 15:56:00
+vm-104,rg-45,sub-30,Success,,2026-03-11 15:56:42
+vm-105,rg-45,sub-30,Success,,2026-03-11 15:57:25
+vm-106,rg-46,sub-30,Success,,2026-03-11 15:58:08
+vm-107,rg-45,sub-30,Success,,2026-03-11 15:58:53
+vm-108,rg-45,sub-30,Success,,2026-03-11 16:00:20
+vm-109,rg-46,sub-30,Success,,2026-03-11 16:01:39
+vm-110,rg-45,sub-30,Success,,2026-03-11 16:02:35
+vm-111,rg-45,sub-30,Success,,2026-03-11 16:03:30
+vm-112,rg-46,sub-30,Success,,2026-03-11 16:04:27
+vm-113,rg-45,sub-30,Success,,2026-03-11 16:05:16
+vm-114,rg-48,sub-30,Success,,2026-03-11 16:06:32
+vm-115,rg-47,sub-30,Success,,2026-03-11 16:07:17
+vm-116,rg-45,sub-30,Success,,2026-03-11 16:08:02
+vm-117,rg-46,sub-30,Success,,2026-03-11 16:08:45
+vm-118,rg-46,sub-30,Success,,2026-03-11 16:09:29
+vm-119,rg-45,sub-30,Success,,2026-03-11 16:10:14
+vm-120,rg-45,sub-30,Success,,2026-03-11 16:11:04
+vm-121,rg-49,sub-30,Success,,2026-03-11 16:12:23
+vm-122,rg-50,sub-30,Success,,2026-03-11 16:13:07
+vm-123,rg-49,sub-30,Success,,2026-03-11 16:13:53
+vm-124,rg-51,sub-31,Success,,2026-03-11 16:14:44
+vm-125,rg-52,sub-32,Success,,2026-03-11 16:15:47
+vm-126,rg-53,sub-33,Success,,2026-03-11 16:17:26
+vm-127,rg-54,sub-34,Success,,2026-03-11 16:18:20
+vm-128,rg-54,sub-34,Skipped,"VM not eligible: powerState=VM running, agentStatus=Not Ready",2026-03-11 16:18:35
+vm-129,rg-55,sub-35,Success,,2026-03-11 16:19:30
+vm-130,rg-55,sub-35,Success,,2026-03-11 16:20:18
+vm-131,rg-55,sub-35,Success,,2026-03-11 16:21:05
+vm-132,rg-56,sub-36,Success,,2026-03-11 16:21:48
+vm-133,rg-57,sub-37,Skipped,"VM not eligible: powerState=VM deallocated, agentStatus=None",2026-03-11 16:21:53
+vm-134,rg-58,sub-38,Skipped,"VM not eligible: powerState=VM deallocated, agentStatus=None",2026-03-11 16:21:59
+vm-135,rg-58,sub-38,Success,,2026-03-11 16:22:51
+vm-136,rg-59,sub-39,Skipped,"VM not eligible: powerState=VM deallocated, agentStatus=None",2026-03-11 16:22:56
+vm-137,rg-26,sub-11,Skipped,"VM not eligible: powerState=VM deallocated, agentStatus=None",2026-03-11 16:23:02
+vm-138,rg-60,sub-40,Success,,2026-03-11 16:24:20
+vm-139,rg-61,sub-41,Success,,2026-03-11 16:25:15
+vm-140,rg-62,sub-42,Success,,2026-03-11 16:26:29
+vm-141,rg-62,sub-42,Skipped,"VM not eligible: powerState=VM deallocated, agentStatus=None",2026-03-11 16:26:35
+vm-142,rg-63,sub-43,Success,,2026-03-11 16:27:53
+vm-143,rg-63,sub-43,Success,,2026-03-11 16:28:37
+vm-144,rg-64,sub-44,Skipped,"VM not eligible: powerState=VM deallocated, agentStatus=None",2026-03-11 16:28:43
+vm-145,rg-64,sub-44,Skipped,"VM not eligible: powerState=VM deallocated, agentStatus=None",2026-03-11 16:28:48
+vm-146,rg-65,sub-45,Success,,2026-03-11 16:29:31
+vm-147,rg-65,sub-45,Success,,2026-03-11 16:30:13
+vm-148,rg-66,sub-46,Success,,2026-03-11 16:31:00
+vm-149,rg-66,sub-46,Success,,2026-03-11 16:31:43
+vm-150,rg-67,sub-47,Success,,2026-03-11 16:32:29
+vm-151,rg-67,sub-47,Success,,2026-03-11 16:33:15
+vm-152,rg-29,sub-18,Success,,2026-03-11 16:34:08
+vm-153,rg-31,sub-20,Success,,2026-03-11 16:34:50
+vm-154,rg-31,sub-20,Success,,2026-03-11 16:35:33
+vm-155,rg-68,sub-48,Success,,2026-03-11 16:36:17
+vm-156,rg-68,sub-48,Skipped,"VM not eligible: powerState=VM deallocated, agentStatus=None",2026-03-11 16:36:23
+vm-157,rg-68,sub-48,Success,,2026-03-11 16:37:09
+vm-158,rg-68,sub-48,Success,,2026-03-11 16:38:08
+vm-159,rg-13,sub-10,Success,,2026-03-11 16:38:51

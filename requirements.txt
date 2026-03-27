@@ -1,0 +1,9 @@
+# Requirements — Reset VM Password
+#
+# This script uses only Python standard library modules:
+#   csv, subprocess, getpass, os, json, datetime
+#
+# No third-party packages are required.
+#
+# External dependency (not pip-installable):
+#   Azure CLI (az) >= 2.50  —  https://learn.microsoft.com/en-us/cli/azure/install-azure-cli
